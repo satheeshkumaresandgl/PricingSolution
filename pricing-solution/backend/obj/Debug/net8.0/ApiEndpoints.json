@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "PricingApi.Controllers.PricingController",
+    "Method": "Calculate",
+    "RelativePath": "api/Pricing/calculate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "PricingApi.Controllers.BasketRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PricingApi.Controllers.PricingController",
+    "Method": "Products",
+    "RelativePath": "api/Pricing/products",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
